@@ -592,4 +592,11 @@ client.once("clientReady", async () => {
   }, VILLAGE_INTERVAL_MINUTES * 60 * 1000);
 });
 
+console.log("DISCORD_TOKEN vorhanden:", !!process.env.DISCORD_TOKEN);
+console.log("DISCORD_TOKEN Länge:", (process.env.DISCORD_TOKEN || "").length);
+console.log(
+  "DISCORD_TOKEN Anfang:",
+  (process.env.DISCORD_TOKEN || "").slice(0, 8)
+);
+
 client.login(TOKEN);
